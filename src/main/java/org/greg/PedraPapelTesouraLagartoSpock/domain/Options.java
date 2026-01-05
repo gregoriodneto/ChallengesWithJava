@@ -1,4 +1,4 @@
-package org.greg.PedraPapelTesouraLagartoSpock;
+package org.greg.PedraPapelTesouraLagartoSpock.domain;
 
 public enum Options {
     STONE,

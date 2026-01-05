@@ -1,14 +1,15 @@
 package org.greg.PedraPapelTesouraLagartoSpock;
 
+import org.greg.PedraPapelTesouraLagartoSpock.domain.GameEngine;
+import org.greg.PedraPapelTesouraLagartoSpock.ui.ConsoleGameUI;
+
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        try (Scanner enter = new Scanner(System.in)) {
-            StonePaperScissorsLizardSpock game =
-                    new StonePaperScissorsLizardSpock(enter);
-
-            game.player();
-        }
+        Scanner scanner = new Scanner(System.in);
+        GameEngine game = new GameEngine();
+        ConsoleGameUI ui = new ConsoleGameUI(scanner, game);
+        ui.start();
     }
 }
